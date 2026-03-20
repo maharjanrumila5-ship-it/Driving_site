@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>最高のスタートを。| 運転免許アカデミー</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <a href="index.html">Home</a>
+
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+
+            <a href="#" class="text-2xl font-extrabold text-blue-600 tracking-tight">
+                運転免許アカデミー
+            </a>
+            <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                <a href="#features" class="hover:text-blue-600 transition duration-150">選ばれる理由</a>
+                <a href="#courses" class="hover:text-blue-600 transition duration-150">コース紹介</a>
+                <a href="#testimonials" class="hover:text-blue-600 transition duration-150">お客様の声</a>
+                <a href="#contact" class="hover:text-blue-600 transition duration-150">お問い合わせ</a>
+            </nav>
+            <!-- CTAボタン (デスクトップ) -->
+            <a href="#contact" class="hidden md:block bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition duration-150 shadow-md">
+                無料体験に申し込む
+            </a>
+            <!-- モバイルメニューボタン (簡略化のため非表示、またはここにハンバーガーアイコンを配置) -->
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. ヒーローセクション -->
+        <section class="bg-blue-50 pt-16 pb-24 sm:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+                <!-- テキストコンテンツ -->
+                <div>
+                    <span class="inline-block bg-blue-200 text-blue-800 text-sm font-semibold px-3 py-1 rounded-full mb-4">
+                        安全運転の第一歩
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900 mb-6">
+                        最高のスタートを。<br class="hidden sm:inline">運転免許取得なら私たちにお任せください。
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                        経験豊富な指導員と柔軟なスケジュールで、あなたの免許取得を徹底サポートします。安心して運転を始めましょう。
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#contact" class="w-full sm:w-auto text-center bg-blue-600 text-white text-lg font-bold px-8 py-3 rounded-xl hover:bg-blue-700 transition duration-300 shadow-xl transform hover:scale-105">
+                            無料体験に申し込む
+                        </a>
+                        <a href="#courses" class="w-full sm:w-auto text-center bg-transparent border-2 border-blue-600 text-blue-600 text-lg font-bold px-8 py-3 rounded-xl hover:bg-blue-600 hover:text-white transition duration-300">
+                            コースを見る
+                        </a>
+                    </div>
+                </div>
+                <!-- 画像 (視覚的な魅力とモバイル対応のため、プレースホルダーを使用) -->
+                <div class="hidden md:block">
+                    <!-- 安全な運転をイメージさせる画像 -->
+                    <img src="https://placehold.co/600x400/3B82F6/FFFFFF?text=Driving+Safety" 
+                         alt="安全運転のイメージ" 
+                         class="rounded-3xl shadow-2xl object-cover w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 選ばれる理由/特徴セクション -->
+        <section id="features" class="py-20 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">私たちが選ばれる理由</h2>
+                    <p class="text-lg text-gray-500">お客様の成功と安全を最優先に考えたサービスを提供します。</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- 特徴 1: 経験豊富な指導員 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                        <div class="text-blue-600 mb-4">
+                            <!-- アイコン: ユーザーアイコン -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">経験豊富な指導員</h3>
+                        <p class="text-gray-600">長年の実績を持つプロフェッショナルが、一人ひとりの習熟度に合わせて丁寧に指導します。</p>
+                    </div>
+
+                    <!-- 特徴 2: 柔軟なスケジュール -->
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                        <div class="text-blue-600 mb-4">
+                            <!-- アイコン: カレンダーアイコン -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-check"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m10 16 2 2 4-4"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">柔軟なスケジュール</h3>
+                        <p class="text-gray-600">アプリやオンラインで簡単に予約・キャンセルが可能。忙しい方でも無理なく通えます。</p>
+                    </div>
+
+                    <!-- 特徴 3: 高い合格率 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                        <div class="text-blue-600 mb-4">
+                            <!-- アイコン: トロフィーアイコン -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14h4"/><path d="M12 17v5"/><path d="M20 9c0 4.4-4 8-8 8s-8-3.6-8-8V5c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">高い合格率</h3>
+                        <p class="text-gray-600">最新の教習設備と合格のための独自のカリキュラムで、確実な合格をサポートします。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. コース紹介セクション -->
+        <section id="courses" class="py-20 sm:py-24 bg-blue-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">コース紹介</h2>
+                    <p class="text-lg text-gray-500">あなたのライフスタイルに合わせた最適なプランをお選びください。</p>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-8">
+                    
+                    <!-- コース 1: 標準コース -->
+                    <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-blue-500 flex flex-col">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">標準コース</h3>
+                        <p class="text-gray-500 mb-4">じっくりと時間をかけて基礎から学びたい方向け。</p>
+                        <div class="text-4xl font-extrabold text-blue-600 mb-6">
+                            ¥300,000<span class="text-xl font-normal text-gray-500">〜</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-700 flex-grow">
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>自分のペースで進められる</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>無料の補習サポート付き</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>卒業まで最大1年間有効</li>
+                        </ul>
+                        <a href="#contact" class="mt-8 text-center bg-blue-600 text-white font-semibold py-3 rounded-lg hover:bg-blue-700 transition duration-300">
+                            詳細を見る
+                        </a>
+                    </div>
+
+                    <!-- コース 2: 短期集中コース (おすすめ) -->
+                    <div class="bg-white p-8 rounded-2xl shadow-2xl border-t-4 border-indigo-600 ring-4 ring-indigo-300 transform scale-105 flex flex-col">
+                        <div class="text-center">
+                            <span class="inline-block bg-indigo-600 text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">
+                                ★ 一番人気 ★
+                            </span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">短期集中コース</h3>
+                        <p class="text-gray-500 mb-4">早く免許を取得したい、時間に余裕のある学生・社会人向け。</p>
+                        <div class="text-4xl font-extrabold text-indigo-600 mb-6">
+                            ¥350,000<span class="text-xl font-normal text-gray-500">〜</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-700 flex-grow">
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>最短2週間で卒業可能</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>予約が確約される専属プラン</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>優先的な技能教習予約</li>
+                        </ul>
+                        <a href="#contact" class="mt-8 text-center bg-indigo-600 text-white font-bold py-3 rounded-lg hover:bg-indigo-700 transition duration-300 shadow-lg">
+                            今すぐ申し込む
+                        </a>
+                    </div>
+
+                    <!-- コース 3: 初心者安心パック -->
+                    <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-gray-400 flex flex-col">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">初心者向け安心パック</h3>
+                        <p class="text-gray-500 mb-4">運転に自信がない、初めての方に特におすすめ。</p>
+                        <div class="text-4xl font-extrabold text-gray-600 mb-6">
+                            ¥320,000<span class="text-xl font-normal text-gray-500">〜</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-700 flex-grow">
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>技能教習が追加で10時間無料</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>優しい指導員を優先的にアサイン</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>無制限の学科試験対策</li>
+                        </ul>
+                        <a href="#contact" class="mt-8 text-center bg-gray-600 text-white font-semibold py-3 rounded-lg hover:bg-gray-700 transition duration-300">
+                            詳細を見る
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- 5. お客様の声/口コミセクション -->
+        <section id="testimonials" class="py-20 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">お客様の声</h2>
+                    <p class="text-lg text-gray-500">実際に当校で免許を取得された方の体験談です。</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- 口コミ 1 -->
+                    <div class="bg-blue-50 p-6 rounded-2xl shadow-md border-l-4 border-blue-500">
+                        <p class="text-yellow-500 text-2xl mb-3">★★★★★</p>
+                        <p class="italic text-gray-700 mb-4">「運転が怖かった私でも、熱心で親切な先生のおかげで自信を持って路上に出ることができました。スケジュール調整も簡単で助かりました！」</p>
+                        <p class="font-semibold text-gray-900">- 山田 太郎 様 (20代・会社員)</p>
+                    </div>
+
+                    <!-- 口コミ 2 -->
+                    <div class="bg-blue-50 p-6 rounded-2xl shadow-md border-l-4 border-blue-500">
+                        <p class="text-yellow-500 text-2xl mb-3">★★★★★</p>
+                        <p class="italic text-gray-700 mb-4">「短期集中コースで申し込みましたが、本当にスムーズに卒業できました。合格率が高いというのも納得の指導内容です。」</p>
+                        <p class="font-semibold text-gray-900">- 佐藤 花子 様 (10代・学生)</p>
+                    </div>
+
+                    <!-- 口コミ 3 -->
+                    <div class="bg-blue-50 p-6 rounded-2xl shadow-md border-l-4 border-blue-500">
+                        <p class="text-yellow-500 text-2xl mb-3">★★★★★</p>
+                        <p class="italic text-gray-700 mb-4">「仕事の合間を縫って通う必要がありましたが、夜間や週末の予約が取りやすく、無理なく卒業できました。ありがとうございます！」</p>
+                        <p class="font-semibold text-gray-900">- 田中 健一 様 (30代・自営業)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 最終CTAセクション/お問い合わせ -->
+        <section id="contact" class="py-20 bg-blue-600">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">運転免許取得への第一歩を踏み出しましょう</h2>
+                <p class="text-xl text-blue-100 mb-8">まずは無料の学校見学・説明会へ。お気軽にお問い合わせください。</p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#" class="bg-white text-blue-600 text-lg font-bold px-8 py-3 rounded-xl hover:bg-gray-100 transition duration-300 shadow-xl transform hover:scale-105">
+                        無料体験に申し込む
+                    </a>
+                    <a href="#" class="bg-blue-800 text-white text-lg font-bold px-8 py-3 rounded-xl hover:bg-blue-900 transition duration-300 shadow-xl">
+                        電話でのお問い合わせ (0120-XXX-XXX)
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. フッター -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-lg font-bold mb-4">運転免許アカデミー</p>
+            <nav class="space-x-4 mb-4 text-sm text-gray-400">
+                <a href="#" class="hover:text-blue-400 transition">プライバシーポリシー</a>
+                <span>|</span>
+                <a href="#" class="hover:text-blue-400 transition">利用規約</a>
+                <span>|</span>
+                <a href="#" class="hover:text-blue-400 transition">サイトマップ</a>
+            </nav>
+            <p class="text-gray-500 text-sm">© 2024 運転免許アカデミー All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
